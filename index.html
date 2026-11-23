@@ -10,50 +10,50 @@
 <body>
 
 <header class="header">
-    <a href="#Home" class="logo">SIMPLY CHOCOLATE <img src="/img/Logo.webp" alt="Logo"></a>
-    <nav class="nav">
-        <a href="#Home" class="nav-link">Home</a>
-        <a href="#How_it’s_made?" class="nav-link">How it’s made?</a>
-        <a href="#Our_products" class="nav-link">Our products</a>
-        <a href="#Top_sellers" class="nav-link">Top sellers</a>
-        <a href="#Chocolate_is_loved" class="nav-link">Chocolate is loved</a>
+    <a href="#home" class="logo" aria-label="Simply Chocolate home">SIMPLY CHOCOLATE <img src="img/Logo.webp" alt=""></a>
+    <nav class="nav" aria-label="Footer navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#how-its-made" class="nav-link">How it’s made?</a>
+        <a href="#our-products" class="nav-link">Our products</a>
+        <a href="#top-sellers" class="nav-link">Top sellers</a>
+        <a href="#chocolate-is-loved" class="nav-link">Chocolate is loved</a>
     </nav>
     <div class="icons">
-        <img src="/img/Instagram.webp" alt="Instagram">
-        <img src="/img/Twitter.webp" alt="Twitter">
+        <a href="https://www.instagram.com/" aria-label="Instagram"><img src="img/Instagram.webp" alt=""></a>
+        <a href="https://twitter.com/" aria-label="Twitter"><img src="img/Twitter.webp" alt=""></a>
     </div>
 </header>
 
-<main>
-    <section class="hero" id="Home">
+    <main>
+    <section class="hero" id="home">
         <div class="treat">
-            <h2 class="headline-treat">Treat yourself or a loved one to our finest ingredients for a moment of pure delight!</h2>
+            <h1 class="headline-treat">Treat yourself or a loved one to our finest ingredients for a moment of pure delight!</h1>
             <div class="buttons-treat">
-                <button class="btn-buy-now">Buy now</button>
-                <button class="btn-made">How it’s made</button>
+                <button class="btn-buy-now" type="button" data-open-modal="buy-modal">Buy now</button>
+                <a class="btn-made" href="#how-its-made">How it’s made</a>
             </div>
         </div>
-        <div class="scroll">
-            <p class="text-scroll">scroll down</p>
-            <div class="arrow">˅</div>
-        </div>
+        <a class="scroll" href="#offers">
+            <span class="text-scroll">scroll down</span>
+            <span class="arrow" aria-hidden="true">˅</span>
+        </a>
     </section>
 
 
-    <section class="offers">
+    <section class="offers" id="offers">
         <div class="position-offers">
-            <img src="/img/Chocolate icon.webp" alt="Chocolate icon">
+            <img src="img/Chocolate icon.webp" alt="Chocolate icon">
             <h3 class="heading-offers">Unsurpassed taste</h3>
             <p class="text-offers">Crafted with the finest quality cocoa beans and a dedication to perfection, each bite is a decadent experience that simply cannot be matched. Savor the richness and complexity of our Unsurpassed Taste and discover a new level of chocolate bliss.</p>
         </div>
         <div class="position-offers">
-            <img src="/img/Money icon.webp" alt="Money icon">
+            <img src="img/Money icon.webp" alt="Money icon">
             <h3 class="heading-offers">Affordable price</h3>
             <p class="text-offers">Indulge in high-quality chocolate without breaking the bank with Simply Chocolate's selection of affordable treats. Enjoy mouth-watering truffles and velvety chocolate bars without sacrificing taste or quality. Browse our selection and indulge in affordable luxury today.</p>
         </div>
         <div class="position-offers">
-            <img src="/img/Spoon icon.webp" alt="Spoon icon">
-            <h3 class="heading-offers">Unsurpassed taste</h3>
+            <img src="img/Spoon icon.webp" alt="Spoon icon">
+            <h3 class="heading-offers">Own production</h3>
             <p class="text-offers">We take pride in our own production process, ensuring that every step is carefully crafted to perfection. From selecting the finest ingredients to handcrafting each piece, our attention to detail is evident in every bite.</p>
         </div>
     </section>
@@ -61,95 +61,95 @@
 
     <section class="taste">
         <div class="adds-up">
-            <h2 class="headline">IT ALL ADDS UP TO ONE EXCEPTIONAL <snap>TASTE</snap> SENSATION</h2>
+            <h2 class="headline">IT ALL ADDS UP TO ONE EXCEPTIONAL <span>TASTE</span> SENSATION</h2>
             <p class="text-taste">At Simply Chocolate, we believe that the secret to exceptional chocolate is in the details. From the sourcing of the finest ingredients to the careful crafting of each individual piece, every step of our process adds up to one exceptional taste sensation.</p>
         </div>
 
         <div class="sensation">
-            <div class="card-sensation-front">
-                <img src="/img/Piece of chocolate.webp" alt="Piece of chocolate" style="background-color: var(--accent);"
-                <h3 class="text-sensation-white">MILK CHOCOLATE</h3>
-            </div>
-                <div class="card-sensation-back">
-                    <h3 class="headline-sensation-back">MILK CHOCOLATE</h3>
-                    <div class="insert-sensation-back">
-                        <div class="insert-back-orange">
-                            <p class="text-insert-back">chocolate</p>
-                        </div>
-                        <div class="insert-back-white">
-                            <p class="text-insert-back">the benefits</p>
-                        </div>
-                    </div>
-                    <div class="text-sensation-back">
-                        <p class="text-taste">Milk chocolate is a solid chocolate confectionery containing cocoa, sugar and milk. It is the most consumed type of chocolate. Chocolate was originally sold and consumed as a beverage in pre-Columbian times.</p>
-                    </div>
-                </div>
+            <article class="card-sensation">
+                <button class="card-sensation-trigger" type="button" aria-expanded="false" aria-label="Show information about milk chocolate">
+                    <span class="card-sensation-inner">
+                        <span class="card-sensation-front">
+                            <img src="img/Piece of chocolate.webp" alt="Piece of milk chocolate">
+                            <span class="text-sensation-white">MILK CHOCOLATE</span>
+                        </span>
+                        <span class="card-sensation-back">
+                            <span class="headline-sensation-back">MILK CHOCOLATE</span>
+                            <span class="insert-sensation-back">
+                                <span class="insert-back-orange"><span class="text-insert-back">chocolate</span></span>
+                                <span class="insert-back-white"><span class="text-insert-back">the benefits</span></span>
+                            </span>
+                            <span class="text-sensation-back">Milk chocolate is a solid chocolate confectionery containing cocoa, sugar and milk. It is one of the most popular types of chocolate.</span>
+                        </span>
+                    </span>
+                </button>
+            </article>
 
-            <div class="card-sensation-front">
-                <img src="/img/Milk.webp" alt="Milk" style="background-color: var(--primary); border: 1px solid var(--accent); padding: 5px;"
-                <h3 class="text-sensation-black">MILK</h3>
-            </div>
-                <div class="card-sensation-back">
-                    <h3 class="headline-sensation-back">MILK</h3>
-                    <div class="insert-sensation-back">
-                        <div class="insert-back-orange">
-                            <p class="text-insert-back">milk </p>
-                        </div>
-                        <div class="insert-back-white">
-                            <p class="text-insert-back">the benefits</p>
-                        </div>
-                    </div>
-                    <div class="text-sensation-back">
-                        <p class="text-taste">Milk is a white liquid food produced by the mammary glands of mammals. It is the primary source of nutrition for young mammals (including breastfed human infants) before they are able to digest solid food.</p>
-                    </div>
-                </div>
+            <article class="card-sensation">
+                <button class="card-sensation-trigger" type="button" aria-expanded="false" aria-label="Show information about milk">
+                    <span class="card-sensation-inner">
+                        <span class="card-sensation-front">
+                            <img src="img/Milk.webp" alt="Fresh milk">
+                            <span class="text-sensation-black">MILK</span>
+                        </span>
+                        <span class="card-sensation-back">
+                            <span class="headline-sensation-back">MILK</span>
+                            <span class="insert-sensation-back">
+                                <span class="insert-back-orange"><span class="text-insert-back">milk</span></span>
+                                <span class="insert-back-white"><span class="text-insert-back">the benefits</span></span>
+                            </span>
+                            <span class="text-sensation-back">Milk is a white liquid food produced by the mammary glands of mammals. It provides important nutrients and gives milk chocolate its creamy texture.</span>
+                        </span>
+                    </span>
+                </button>
+            </article>
 
-            <div class="card-sensation-front">
-                <img src="/img/Nuts.webp" alt="Nuts" style="background-color: var(--accent-bg);"
-                <h3 class="text-sensation-white">NUTS</h3>
-            </div>
-                <div class="card-sensation-back">
-                    <h3 class="headline-sensation-back">NUTS</h3>
-                    <div class="insert-sensation-back">
-                        <div class="insert-back-orange">
-                            <p class="text-insert-back">nuts</p>
-                        </div>
-                        <div class="insert-back-white">
-                            <p class="text-insert-back">the benefits</p>
-                        </div>
-                    </div>
-                    <div class="text-sensation-back">
-                        <p class="text-taste">Almonds, pistachios, and walnuts are some types of nuts that contain healthy nutrients. When eaten as part of a nutrient-dense diet, these 9 nuts may offer benefits such as reducing your risk of heart disease.</p>
-                    </div>
-                </div>
+            <article class="card-sensation">
+                <button class="card-sensation-trigger" type="button" aria-expanded="false" aria-label="Show information about nuts">
+                    <span class="card-sensation-inner">
+                        <span class="card-sensation-front">
+                            <img src="img/Nuts.webp" alt="Assorted nuts">
+                            <span class="text-sensation-white">NUTS</span>
+                        </span>
+                        <span class="card-sensation-back">
+                            <span class="headline-sensation-back">NUTS</span>
+                            <span class="insert-sensation-back">
+                                <span class="insert-back-orange"><span class="text-insert-back">nuts</span></span>
+                                <span class="insert-back-white"><span class="text-insert-back">the benefits</span></span>
+                            </span>
+                            <span class="text-sensation-back">Almonds, pistachios and walnuts contain healthy nutrients. They add a satisfying crunch and rich flavour to chocolate.</span>
+                        </span>
+                    </span>
+                </button>
+            </article>
 
-            <div class="card-sensation-front">
-                <img src="/img/Chocolate crumbs.webp" alt="Piece of chocolate" style="background-color: var(--primary); border: 1px solid var(--accent); padding: 5px;"
-                <h3 class="text-sensation-black">SEMI - SWEET CHOCOLATE</h3>
-            </div>
-                <div class="card-sensation-back">
-                    <h3 class="headline-sensation-back">SEMI - SWEET CHOCOLATE</h3>
-                    <div class="insert-sensation-back">
-                        <div class="insert-back-orange">
-                            <p class="text-insert-back">sweet chocolate</p>
-                        </div>
-                        <div class="insert-back-white">
-                            <p class="text-insert-back">the benefits</p>
-                        </div>
-                    </div>
-                    <div class="text-sensation-back">
-                        <p class="text-taste">Semi-sweet chocolate has a cocoa solid content of 35 to 65%. One of the best ways to gain an understanding of this type of chocolate is to compare it to a different type of chocolate.</p>
-                    </div>
-                </div>
+            <article class="card-sensation">
+                <button class="card-sensation-trigger" type="button" aria-expanded="false" aria-label="Show information about semi-sweet chocolate">
+                    <span class="card-sensation-inner">
+                        <span class="card-sensation-front">
+                            <img src="img/Chocolate crumbs.webp" alt="Semi-sweet chocolate pieces">
+                            <span class="text-sensation-black">SEMI-SWEET CHOCOLATE</span>
+                        </span>
+                        <span class="card-sensation-back">
+                            <span class="headline-sensation-back">SEMI-SWEET CHOCOLATE</span>
+                            <span class="insert-sensation-back">
+                                <span class="insert-back-orange"><span class="text-insert-back">sweet chocolate</span></span>
+                                <span class="insert-back-white"><span class="text-insert-back">the benefits</span></span>
+                            </span>
+                            <span class="text-sensation-back">Semi-sweet chocolate usually contains around 35–65% cocoa solids, balancing sweetness with a more pronounced cocoa flavour.</span>
+                        </span>
+                    </span>
+                </button>
+            </article>
         </div>
     </section>
 
 
-    <section class="made" id="How_it’s_made?">
-        <h2 class="headline">HOW IT’S <snap>MADE?</snap></h2>
+    <section class="made" id="how-its-made">
+        <h2 class="headline">HOW IT’S <span>MADE?</span></h2>
         
         <div class="filling-made">
-            <div class="left-made"><img src="/img/Video showing how chocolate is made.webp"</div>
+            <div class="left-made"><img src="img/Video showing how chocolate is made.webp" alt="Chocolate being made"></div>
             <div class="right-made">
                 <h3 class="headline-right-made">Try  our chocolates today and discover the perfect balance of flavor</h3>
                 <ul class="text-right-made">
@@ -164,12 +164,12 @@
     </section>
 
 
-    <section class="products" id="Our_products">
-        <h2 class="headline">OUR <snap>PRODUCTS</snap></h2>
+    <section class="products" id="our-products">
+        <h2 class="headline">OUR <span>PRODUCTS</span></h2>
 
         <div class="chocolates">
             <div class="card-chocolates">
-                <img src="/img/Oranges.webp" alt="Chocolate Oranges">
+                <img src="img/Oranges.webp" alt="Chocolate Oranges">
                 <h3 class="headline-chocolates">ORANGE</h3>
                 <p class="text-chocolates">Dark chocolate</p>
                     <div class="price-chocolates" >
@@ -177,23 +177,23 @@
                     </div>
             </div>
             <div class="card-chocolates">
-                <img src="/img/Apple&cranderry.webp" alt="Chocolate Apple&Cranberry">
-                <h3 class="headline-chocolates">APPLE&CRANBERRY</h3>
+                <img src="img/Apple&cranderry.webp" alt="Chocolate Apple&Cranberry">
+                <h3 class="headline-chocolates">APPLE &amp; CRANBERRY</h3>
                 <p class="text-chocolates">Milk chocolate</p>
                     <div class="price-chocolates" >
                         <p class="price">50 UAH</p>
                     </div>
             </div>
             <div class="card-chocolates">
-                <img src="/img/Lime&sea salt.webp" alt="Chocolate Lime&sea salt">
-                <h3 class="headline-chocolates">LIME&SEA SALT</h3>
+                <img src="img/Lime&sea salt.webp" alt="Chocolate Lime&sea salt">
+                <h3 class="headline-chocolates">LIME &amp; SEA SALT</h3>
                 <p class="text-chocolates">Dark chocolate</p>
                     <div class="price-chocolates" >
                         <p class="price">66 UAH</p>
                     </div>
             </div>
             <div class="card-chocolates">
-                <img src="/img/Pineapple.webp" alt="Chocolate Pineapple">
+                <img src="img/Pineapple.webp" alt="Chocolate Pineapple">
                 <h3 class="headline-chocolates">PINEAPPLE</h3>
                 <p class="text-chocolates">Dark chocolate</p>
                     <div class="price-chocolates" >
@@ -217,10 +217,10 @@
 
     <section class="exclusive">
         <div class="left-exclusive">
-            <img src="/img/Raspberry&Pistachio.webp" alt="Raspberry&Pistachio">
+            <img src="img/Raspberry&Pistachio.webp" alt="Raspberry&Pistachio">
         </div>
         <div class="right-exclusive">
-            <h2 class="headline-right-exclusive"><snap>Raspberry</snap> & Pistachio</h2>
+            <h2 class="headline-right-exclusive"><span>Raspberry</span> & Pistachio</h2>
             <p class="text-right-exclusive">A delightful combination of rich dark chocolate, sweet raspberries and crunchy pistachios. A perfect balance of fruity freshness and nutty sweetness, created for those who love discovering extraordinary flavours.</p>
             <p class="quote-right-exclusive">Limited edition — a little moment of indulgence, available for a limited time.</p>
         </div>
@@ -228,64 +228,37 @@
     </section>
 
 
-    <section class="sellers" id="Top_sellers">
+    <section class="sellers" id="top-sellers">
         <h2 class="headline">TOP SELLERS</h2>
 
         <div class="photo-sellers">
-            <img src="/img/Picture of chocolate and nuts.webp" alt="Picture of chocolate and nuts">
-            <img src="/img/Picture chocolate bar with nuts and raisins.webp" alt="Picture chocolate bar with nuts and raisins">
-            <img src="/img/Picture of chocolate tower.webp" alt="Picture of chocolate tower">
+            <img src="img/Picture of chocolate and nuts.webp" alt="Chocolate pieces with nuts">
+            <img src="img/Picture chocolate bar with nuts and raisins.webp" alt="Chocolate bar with nuts and raisins">
+            <img src="img/Picture of chocolate tower.webp" alt="Chocolate pieces arranged in a tower">
         </div>
 
         <div>
             <div class="left-sellers"><p class="text-sellers">Crazy enough chocolate originates from a bean just like the coffee bean called Cacao. Cacao has been around for thousands of years and was first discovered by the Native American tribe called the Mayans.</p></div>
-            <button class="btn-buy-now" id="btn-sellers">Buy now</button>
+            <button class="btn-buy-now" id="btn-sellers" type="button" data-open-modal="buy-modal">Buy now</button>
         </div>
-
-                <div id="modal-sellers" class="modal-sellers">
-                    <div class="top-modal-sellers">
-                        <button id="closebtn">X</button>
-                    </div>
-                    <h2 class="headline-modal-sellers">BUY NOW</h2>
-
-                    <div class="types">
-                        <div class="card-types">
-                            <img src="/img/Chocolate shavings.webp" alt="Chocolate shavings">
-                            <div class="grammage-types">100 g</div>
-                        </div>
-                        <div class="card-types">
-                            <img src="/img/White and milk chocolate.webp" alt="White and milk chocolate">
-                            <div class="grammage-types">200 g</div>
-                        </div>
-                        <div class="card-types">
-                            <img src="/img/Chocolate bar with grated shavings.webp" alt="Chocolate bar with grated shavings">
-                            <div class="grammage-types">300 g</div>
-                        </div>
-                    </div>
-
-                    
-
-
-                </div>
-
     </section>
 
-    <section class="loved" id="Chocolate_is_loved">
-        <h2 class="headline"><snap>CHOCOLATE</snap> IS LOVED</h2>
+    <section class="loved" id="chocolate-is-loved">
+        <h2 class="headline"><span>CHOCOLATE</span> IS LOVED</h2>
 
         <div class="people">
             <div class="card-people">
-                <img src="/img/Victoria Dobrzhanska.webp" alt="Victoria Dobrzhanska">
+                <img src="img/Victoria Dobrzhanska.webp" alt="Victoria Dobrzhanska">
                 <h3 class="headline-people">Victoria Dobrzhanska</h3>
                 <p class="text-people">I love this chocolate bar. Perfect combination of light crispy wafer, covered in a thin layer chocolate.</p>
             </div>
             <div class="card-people">
-                <img src="/img/Nazar Babenko.webp" alt="Nazar Babenko">
+                <img src="img/Nazar Babenko.webp" alt="Nazar Babenko">
                 <h3 class="headline-people">Nazar Babenko</h3>
                 <p class="text-people">This chocolate confection is a delight! A delight! The wafer is light and crisp, the hazelnut cream is smooth, and the chocolate is good.</p>
             </div>
             <div class="card-people">
-                <img src="/img/Olena Kampusch.webp" alt="Olena Kampusch">
+                <img src="img/Olena Kampusch.webp" alt="Olena Kampusch">
                 <h3 class="headline-people">Olena Kampusch</h3>
                 <p class="text-people"> Chocolate is a family favourite treat. Love the delicious smooth chocolate and the creaminess inside. The wafer is soft but crunchy.</p>
             </div>
@@ -298,7 +271,7 @@
             <div class="empty-pagination"></div>
         </div>
 
-        <button class="btn-loved">Leave a review</button>
+        <button class="btn-loved" type="button" data-open-modal="review-modal">Leave a review</button>
 
     </section>
 
@@ -307,21 +280,15 @@
         <div class="filling-explore">
             <h2 class="headline-explore">EXPLORE OUR NEW CHOCOLATE FIRST</h2>
             <p class="text-explore">From the velvety texture to the rich and complex flavor, our New Chocolate is a true indulgence that will leave you craving more. Made with only the finest ingredients and handcrafted with the utmost care, each piece is a work of art that is sure to please.</p>
-            <button class="btn-explore" id="btn-explore">Subscribe</button>
+            <button class="btn-explore" id="btn-explore" type="button" data-open-modal="subscribe-modal">Subscribe</button>
         </div>
-
-                <div id="modal-explore" class="modal-explore">
-
-
-                </div>
-
-    </section>
+</section>
 </main>
 
 
 <footer class="footer">
     <div class="left-footer">
-        <h2 class="headline-footer"><snap>Chocolate</snap> a delicious cure for a bad day</h2>
+        <h2 class="headline-footer"><span>Chocolate</span> a delicious cure for a bad day</h2>
     </div>
     <div class="right-footer">
         <div>
@@ -330,20 +297,126 @@
             <p class="text-right-footer">simplychoc@gmail.com</p>
         </div>
         <div class="icons">
-            <img src="/img/Instagram.webp" alt="Instagram">
-            <img src="/img/Twitter.webp" alt="Twitter">
+            <img src="img/Instagram.webp" alt="Instagram">
+            <img src="img/Twitter.webp" alt="Twitter">
         </div>
     </div>
     <div class="bottom">
-        <nav class="nav">
-        <a href="#Home" class="nav-link">Home</a>
-        <a href="#How_it’s_made?" class="nav-link">How it’s made?</a>
-        <a href="#Our_products" class="nav-link">Our products</a>
-        <a href="#Top_sellers" class="nav-link">Top sellers</a>
-        <a href="#Chocolate_is_loved" class="nav-link">Chocolate is loved</a>
+        <nav class="nav" aria-label="Footer navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#how-its-made" class="nav-link">How it’s made?</a>
+        <a href="#our-products" class="nav-link">Our products</a>
+        <a href="#top-sellers" class="nav-link">Top sellers</a>
+        <a href="#chocolate-is-loved" class="nav-link">Chocolate is loved</a>
     </nav>
     </div>
 </footer>
     
+
+<dialog class="modal-sellers" id="buy-modal" aria-labelledby="buy-modal-title">
+    <div class="modal-content">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close order window">&times;</button>
+        <h2 class="headline-modal-sellers" id="buy-modal-title"><span>BUY</span> NOW</h2>
+
+        <form id="buy-form">
+            <fieldset class="types">
+                <legend class="visually-hidden">Choose chocolate size</legend>
+                <label class="card-types">
+                    <img src="img/Chocolate shavings.webp" alt="Chocolate pieces">
+                    <span class="grammage-types">100 g</span>
+                    <input type="radio" name="chocolate-size" value="100 g" required>
+                </label>
+                <label class="card-types">
+                    <img src="img/White and milk chocolate.webp" alt="White and milk chocolate">
+                    <span class="grammage-types">200 g</span>
+                    <input type="radio" name="chocolate-size" value="200 g">
+                </label>
+                <label class="card-types">
+                    <img src="img/Chocolate bar with grated shavings.webp" alt="Chocolate bar with chocolate shavings">
+                    <span class="grammage-types">300 g</span>
+                    <input type="radio" name="chocolate-size" value="300 g">
+                </label>
+            </fieldset>
+
+            <fieldset class="form-section">
+                <legend>Personal information</legend>
+                <div class="form-row">
+                    <label><span class="visually-hidden">Name</span><input type="text" name="first-name" placeholder="Name" autocomplete="given-name" required></label>
+                    <label><span class="visually-hidden">Surname</span><input type="text" name="last-name" placeholder="Surname" autocomplete="family-name" required></label>
+                </div>
+                <label class="form-field">Email
+                    <input type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+                </label>
+                <label class="form-field">Phone number
+                    <input type="tel" name="phone" placeholder="Phone number" autocomplete="tel" required>
+                </label>
+                <p class="payment-note">Payment details will be entered securely at checkout.</p>
+                <label class="form-field">Comment
+                    <textarea name="order-comment" placeholder="Enter text" rows="3"></textarea>
+                </label>
+            </fieldset>
+
+            <button class="btn-submit" type="submit">Submit</button>
+            <p class="form-feedback" id="buy-feedback" role="status" aria-live="polite"></p>
+        </form>
+    </div>
+</dialog>
+
+
+<dialog class="modal-review" id="review-modal" aria-labelledby="review-title">
+    <div class="modal-content">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close review window">&times;</button>
+
+        <form id="review-form" class="review-form">
+            <h2 class="review-title" id="review-title">LEAVE A REVIEW ABOUT <span>OUR CHOCOLATE</span></h2>
+            <label class="form-field">
+                <span class="visually-hidden">Name</span>
+                <input type="text" name="review-name" placeholder="Name" autocomplete="name" required>
+            </label>
+            <label class="form-field">
+                <span class="visually-hidden">Email</span>
+                <input type="email" name="review-email" placeholder="Email" autocomplete="email" required>
+            </label>
+            <label class="form-field">
+                <span class="visually-hidden">Phone number</span>
+                <input type="tel" name="review-phone" placeholder="Phone number" autocomplete="tel">
+            </label>
+            <label class="form-field">
+                <span class="visually-hidden">Your comment</span>
+                <textarea name="review-message" placeholder="Enter text" rows="5" required minlength="3"></textarea>
+            </label>
+            <button class="btn-submit" type="submit">Send</button>
+        </form>
+
+        <section class="review-thank-you" id="review-thank-you" hidden aria-live="polite">
+            <button class="modal-close" type="button" data-close-modal aria-label="Close thank-you message">&times;</button>
+            <img src="img/Piece of chocolate.webp" alt="Chocolate bar">
+            <div class="thank-you-copy">
+                <h2>THANK YOU<br>FOR YOUR FEEDBACK!</h2>
+                <p>We are so happy to hear from you!</p>
+            </div>
+        </section>
+    </div>
+</dialog>
+
+
+<dialog class="modal-explore" id="subscribe-modal" aria-labelledby="subscribe-title">
+    <div class="subscribe-content">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close subscription window">&times;</button>
+        <img class="subscribe-image" src="img/Lots of chocolate.webp" alt="A selection of chocolate pieces">
+        <div class="subscribe-body">
+            <h2 id="subscribe-title">EXPLORE OUR <span>NEW CHOCOLATE</span> FIRST!</h2>
+            <form id="subscribe-form">
+                <label class="visually-hidden" for="subscribe-email">Email address</label>
+                <input id="subscribe-email" type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+                <button class="btn-submit" type="submit">Submit</button>
+            </form>
+            <p class="form-feedback" id="subscribe-feedback" role="status" aria-live="polite"></p>
+        </div>
+    </div>
+</dialog>
+
+<script src="script.js"></script>
+
 </body>
 </html>
