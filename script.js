@@ -83,5 +83,59 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
+/////////
+
+
+const endDate = new Date("2026-12-31T23:59:59");
+
+const daysElement = document.querySelector('[data-unit="days"]');
+const hoursElement = document.querySelector('[data-unit="hours"]');
+const minutesElement = document.querySelector('[data-unit="minutes"]');
+const secondsElement = document.querySelector('[data-unit="seconds"]');
+
+const countdownMessage = document.querySelector("#countdown-message");
+const buyButton = document.querySelector(".btn-limited");
+
+
+function updateCountdown() {
+    const now = new Date();
+    const difference = endDate - now;
+
+    if (difference <= 0) {
+
+        daysElement.textContent = "00";
+        hoursElement.textContent = "00";
+        minutesElement.textContent = "00";
+        secondsElement.textContent = "00";
+
+        countdownMessage.hidden = false;
+        buyButton.disabled = true;
+        clearInterval(countdownInterval);
+        return;
+    }
+
+    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+    const hours = Math.floor(
+        (difference / (1000 * 60 * 60)) % 24
+    );
+
+    const minutes = Math.floor(
+        (difference / (1000 * 60)) % 60
+    );
+
+    const seconds = Math.floor(
+        (difference / 1000) % 60
+    );
+
+    daysElement.textContent = String(days).padStart(2, "0");
+    hoursElement.textContent = String(hours).padStart(2, "0");
+    minutesElement.textContent = String(minutes).padStart(2, "0");
+    secondsElement.textContent = String(seconds).padStart(2, "0");
+}
+
+updateCountdown();
+const countdownInterval = setInterval(updateCountdown, 1000);
+
+
 
 

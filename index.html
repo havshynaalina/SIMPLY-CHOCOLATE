@@ -11,7 +11,7 @@
 
 <header class="header">
     <a href="#home" class="logo" aria-label="Simply Chocolate home">SIMPLY CHOCOLATE <img src="img/Logo.webp" alt=""></a>
-    <nav class="nav" aria-label="Footer navigation">
+    <nav class="nav" aria-label="Main navigation">
         <a href="#home" class="nav-link">Home</a>
         <a href="#how-its-made" class="nav-link">How it’s made?</a>
         <a href="#our-products" class="nav-link">Our products</a>
@@ -224,7 +224,7 @@
             <p class="text-right-exclusive">A delightful combination of rich dark chocolate, sweet raspberries and crunchy pistachios. A perfect balance of fruity freshness and nutty sweetness, created for those who love discovering extraordinary flavours.</p>
             <p class="quote-right-exclusive">Limited edition — a little moment of indulgence, available for a limited time.</p>
         </div>
-        <button class="btn-right-exclusive">Access the Exclusive</button>
+        <button class="btn-right-exclusive" data-open-modal="limited-modal">Access the Exclusive</button>
     </section>
 
 
@@ -282,7 +282,7 @@
             <p class="text-explore">From the velvety texture to the rich and complex flavor, our New Chocolate is a true indulgence that will leave you craving more. Made with only the finest ingredients and handcrafted with the utmost care, each piece is a work of art that is sure to please.</p>
             <button class="btn-explore" id="btn-explore" type="button" data-open-modal="subscribe-modal">Subscribe</button>
         </div>
-</section>
+    </section>
 </main>
 
 
@@ -348,17 +348,71 @@
                     <input type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
                 </label>
                 <label class="form-field">Phone number
-                    <input type="tel" name="phone" placeholder="Phone number" autocomplete="tel" required>
+                    <div class="phone-input">
+                        <span class="phone-prefix">
+                        <span aria-hidden="true"><img src="/img/Flag of Ukraine.webp"></span>
+                        <span>+380</span>
+                        </span>
+                        <input type="tel" name="phone" placeholder="XX XXX XX XX" autocomplete="tel-national" required>
+                    </div>
                 </label>
-                <p class="payment-note">Payment details will be entered securely at checkout.</p>
-                <label class="form-field">Comment
-                    <textarea name="order-comment" placeholder="Enter text" rows="3"></textarea>
+
+                <div class="form-field card-field">
+                <label for="card-number">Card number</label>
+                    <div class="card-input">
+                        <input type="text" id="card-number" name="card-number" placeholder="Enter card" autocomplete="off">
+                        <img src="img/Mastercard.webp" alt="Mastercard">
+                    </div>
+                </div>
+                <label class="form-field">Comment<textarea name="order-comment" placeholder="Enter text" rows="3"></textarea>
                 </label>
             </fieldset>
 
             <button class="btn-submit" type="submit">Submit</button>
             <p class="form-feedback" id="buy-feedback" role="status" aria-live="polite"></p>
         </form>
+    </div>
+</dialog>
+
+
+<dialog class="modal-limited" id="limited-modal" aria-labelledby="limited-title">
+    <div class="limited-content">
+
+        <button class="modal-close" type="button" data-close-modal aria-label="Close limited edition window">&times;</button>
+
+        <h2 class="limited-heading" id="limited-title">
+            DON’T MISS YOUR CHANCE TO GET THIS LIMITED-EDITION
+            CHOCOLATE FLAVOR!<br>
+            YOU DON’T HAVE MUCH TIME LEFT:
+        </h2>
+
+        <img class="limited-image" src="img/Luxe Framboos-Pistache Chocolade.png" alt="Limited edition raspberry and pistachio chocolate">
+
+        <h3 class="limited-flavor">
+            <span>Raspberry</span> &amp; Pistachio
+        </h3>
+
+    <div class="countdown" aria-label="Time remaining">
+        <div class="countdown-item">
+            <div class="countdown-number" data-unit="days">00</div>
+            <span>DAYS</span>
+        </div>
+        <div class="countdown-item">
+            <div class="countdown-number" data-unit="hours">00</div>
+            <span>HOURS</span>
+        </div>
+        <div class="countdown-item">
+            <div class="countdown-number" data-unit="minutes">00</div>
+            <span>MINUTES</span>
+        </div>
+        <div class="countdown-item">
+            <div class="countdown-number" data-unit="seconds">00</div>
+            <span>SECONDS</span>
+        </div>
+    </div>
+
+        <p class="countdown-message" id="countdown-message" hidden>THIS LIMITED EDITION HAS ENDED</p>
+        <button class="btn-limited" type="button" data-open-modal="buy-modal">Buy right now</button>
     </div>
 </dialog>
 
@@ -378,9 +432,15 @@
                 <input type="email" name="review-email" placeholder="Email" autocomplete="email" required>
             </label>
             <label class="form-field">
-                <span class="visually-hidden">Phone number</span>
-                <input type="tel" name="review-phone" placeholder="Phone number" autocomplete="tel">
-            </label>
+    <span class="visually-hidden">Phone number</span>
+    <div class="phone-input">
+        <span class="phone-prefix">
+            <span aria-hidden="true"><img src="/img/Flag of Ukraine.webp" alt="Flag of Ukraine"></span>
+            <span>+380</span>
+        </span>
+        <input type="tel" name="review-phone" placeholder="XX XXX XX XX" autocomplete="tel-national">
+    </div>
+    </label>
             <label class="form-field">
                 <span class="visually-hidden">Your comment</span>
                 <textarea name="review-message" placeholder="Enter text" rows="5" required minlength="3"></textarea>
