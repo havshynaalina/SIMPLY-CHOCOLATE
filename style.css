@@ -1311,7 +1311,7 @@ dialog::backdrop {
 .phone-prefix {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 4px;
     padding: 0 14px;
     font-size: 14px;
     font-weight: var(--font-weight-medium);
@@ -2699,7 +2699,6 @@ dialog::backdrop {
         font-size: 9px;
     }
 }
-
 
 .menu-toggle:focus-visible,
 .nav-link:focus-visible,
