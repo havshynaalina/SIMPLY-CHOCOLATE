@@ -138,4 +138,48 @@ const countdownInterval = setInterval(updateCountdown, 1000);
 
 
 
+const header = document.querySelector(".header");
+const menuToggle = document.querySelector(".menu-toggle");
+const mobileNavLinks = document.querySelectorAll(
+    ".header .nav .nav-link"
+);
+
+if (header && menuToggle) {
+    const setMenuState = (isOpen) => {
+        header.classList.toggle("is-open", isOpen);
+        document.body.classList.toggle("menu-open", isOpen);
+
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close menu" : "Open menu"
+        );
+    };
+
+    menuToggle.addEventListener("click", () => {
+        const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+        setMenuState(!isOpen);
+    });
+
+    mobileNavLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+            setMenuState(false);
+        });
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+            setMenuState(false);
+        }
+    });
+
+    window.addEventListener("resize", () => {
+        if (window.innerWidth > 767) {
+            setMenuState(false);
+        }
+    });
+}
+
+
+
 
